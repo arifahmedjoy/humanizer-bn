@@ -1,0 +1,7 @@
+name: Idea or bug
+description: A new rule, a checker problem, or an installation problem
+body:
+  - type: textarea
+    id: what
+    attributes: { label: What happened or what you propose, description: Include an example. }
+    validations: { required: true }

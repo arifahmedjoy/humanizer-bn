@@ -1,0 +1,22 @@
+name: Unnatural or wrong line
+description: The skill returned Bangla that sounds wrong or changed the meaning. বাংলায় লিখতে পারেন।
+labels: [wording]
+body:
+  - type: textarea
+    id: before
+    attributes: { label: Original text, description: Remove private details first. }
+    validations: { required: true }
+  - type: textarea
+    id: after
+    attributes: { label: What the skill returned }
+    validations: { required: true }
+  - type: textarea
+    id: better
+    attributes: { label: How you would say it, and why }
+    validations: { required: true }
+  - type: input
+    id: context
+    attributes: { label: Where is it used, description: "For example chat, email, shop page, legal document" }
+  - type: input
+    id: model
+    attributes: { label: Model and skill version }

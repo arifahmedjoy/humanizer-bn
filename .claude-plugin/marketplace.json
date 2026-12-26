@@ -1,0 +1,12 @@
+{
+  "name": "humanizer-bn",
+  "description": "Bangla writing skills for Bangladeshi readers.",
+  "owner": { "name": "arifahmedjoy" },
+  "plugins": [
+    {
+      "name": "humanizer-bn",
+      "source": "./",
+      "description": "Make Bangla read like a person wrote it, without changing the meaning."
+    }
+  ]
+}

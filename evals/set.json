@@ -1,0 +1,242 @@
+[
+ {
+  "id": "support-1",
+  "en": "Thanks for getting in touch, and I'm sorry your parcel arrived damaged. If you send us a photo of the box within 14 days, we'll ship a replacement at no extra cost.",
+  "bn": "যোগাযোগ করার জন্য ধন্যবাদ। আপনার পার্সেলটি ক্ষতিগ্রস্ত অবস্থায় পৌঁছেছে বলে আমরা দুঃখিত। ১৪ দিনের মধ্যে বাক্সটির একটি ছবি পাঠালে আমরা কোনো অতিরিক্ত খরচ ছাড়াই নতুন একটি পাঠিয়ে দেব।"
+ },
+ {
+  "id": "support-2",
+  "en": "Good news! Your refund of $42.50 was approved this morning. It should appear on your card within 3 to 5 business days.",
+  "bn": "সুখবর! আপনার $৪২.৫০ রিফান্ড আজ সকালে অনুমোদিত হয়েছে। ৩ থেকে ৫ কর্মদিবসের মধ্যে টাকাটি আপনার কার্ডে দেখতে পাবেন।"
+ },
+ {
+  "id": "support-3",
+  "en": "I understand how frustrating it is to be charged twice. I've cancelled the duplicate payment and added a note to your account so it doesn't happen again.",
+  "bn": "দুইবার টাকা কেটে নিলে কতটা বিরক্ত লাগে, তা আমি বুঝতে পারছি। আমি অতিরিক্ত পেমেন্টটি বাতিল করে দিয়েছি এবং এমনটা যেন আর না ঘটে, সে জন্য আপনার অ্যাকাউন্টে একটি নোট যোগ করেছি।"
+ },
+ {
+  "id": "support-4",
+  "en": "Unfortunately, we can't change the delivery address once an order has left our warehouse. You can still refuse the parcel at the door, and we'll refund you as soon as it comes back to us.",
+  "bn": "দুঃখিত, অর্ডার একবার আমাদের গুদাম থেকে বেরিয়ে গেলে ডেলিভারির ঠিকানা আর পরিবর্তন করা যায় না। তবে ডেলিভারির সময় আপনি পার্সেলটি নিতে অস্বীকার করতে পারেন। সেটি আমাদের কাছে ফেরত আসামাত্র আমরা আপনার টাকা ফেরত দেব।"
+ },
+ {
+  "id": "support-5",
+  "en": "Could you tell us which version of the app you're using? You'll find it under Settings > About, right at the bottom of the screen.",
+  "bn": "আপনি অ্যাপটির কোন ভার্সন ব্যবহার করছেন, জানাবেন কি? Settings > About-এ গেলে স্ক্রিনের একদম নিচে এটি পাবেন।"
+ },
+ {
+  "id": "support-6",
+  "en": "You're all set! Your subscription is paused until 1 March, and you won't be billed before then unless you choose to restart it early.",
+  "bn": "সব ঠিকঠাক হয়ে গেছে! আপনার সাবস্ক্রিপশন ১ মার্চ পর্যন্ত স্থগিত রাখা হয়েছে। আপনি নিজে আগেভাগে আবার চালু না করলে এর আগে কোনো টাকা কাটা হবে না।"
+ },
+ {
+  "id": "email-1",
+  "en": "Hi all, the Thursday budget review has moved to 2:30 p.m. in the small meeting room. Please bring your updated figures, even if they're still rough.",
+  "bn": "সবাইকে জানাচ্ছি, বৃহস্পতিবারের বাজেট পর্যালোচনা সভাটি সরিয়ে দুপুর ২:৩০-এ ছোট মিটিং রুমে নেওয়া হয়েছে। অনুগ্রহ করে আপনাদের হালনাগাদ হিসাব সঙ্গে আনবেন, খসড়া পর্যায়ে থাকলেও।"
+ },
+ {
+  "id": "email-2",
+  "en": "Just a quick reminder that expense reports are due by noon on Friday. Anything submitted later will be paid in next month's cycle.",
+  "bn": "একটু মনে করিয়ে দিচ্ছি, খরচের রিপোর্ট শুক্রবার দুপুর ১২টার মধ্যে জমা দিতে হবে। এরপর জমা দেওয়া রিপোর্টের টাকা পরের মাসের চক্রে পরিশোধ করা হবে।"
+ },
+ {
+  "id": "email-3",
+  "en": "Thank you for covering my shifts last week. I owe you one, and probably a very large coffee.",
+  "bn": "গত সপ্তাহে আমার শিফটগুলো সামলে দেওয়ার জন্য ধন্যবাদ। আমি আপনার কাছে ঋণী রইলাম, আর সম্ভবত খুব বড় এক কাপ কফিও পাওনা রইল।"
+ },
+ {
+  "id": "email-4",
+  "en": "I've attached the revised contract with our comments in the margins. If you have no objections to clauses 4 and 7, we can sign as early as Monday.",
+  "bn": "মার্জিনে আমাদের মন্তব্যসহ সংশোধিত চুক্তিপত্রটি সংযুক্ত করলাম। ৪ ও ৭ নম্বর ধারা নিয়ে আপনার কোনো আপত্তি না থাকলে আমরা সোমবারেই স্বাক্ষর করতে পারি।"
+ },
+ {
+  "id": "email-5",
+  "en": "I'm writing to let you know that I'll be on leave from 8 to 19 July. For urgent matters, please contact the project desk instead of waiting for my reply.",
+  "bn": "জানিয়ে রাখছি, আমি ৮ থেকে ১৯ জুলাই পর্যন্ত ছুটিতে থাকব। জরুরি প্রয়োজনে আমার উত্তরের অপেক্ষা না করে অনুগ্রহ করে প্রজেক্ট ডেস্কে যোগাযোগ করুন।"
+ },
+ {
+  "id": "email-6",
+  "en": "The client liked the second draft but wants a shorter introduction. Could you cut it to about 150 words and send it back to me before the end of the day?",
+  "bn": "দ্বিতীয় খসড়াটি ক্লায়েন্টের পছন্দ হয়েছে, তবে তারা ভূমিকাটি আরও ছোট চান। আপনি কি সেটি কমিয়ে প্রায় ১৫০ শব্দে এনে আজ দিন শেষ হওয়ার আগে আমাকে ফেরত পাঠাতে পারবেন?"
+ },
+ {
+  "id": "social-1",
+  "en": "Day 12 of learning to bake bread: the loaf finally looks like a loaf. The smoke alarm stayed quiet too, so I'm calling it a win.",
+  "bn": "রুটি বেক করা শেখার ১২তম দিন: অবশেষে পাউরুটিটা দেখতে পাউরুটির মতো হয়েছে। স্মোক অ্যালার্মও চুপ ছিল, তাই এটাকে আমি জয়ই বলব।"
+ },
+ {
+  "id": "social-2",
+  "en": "Does anyone else open the fridge five times hoping something new has appeared? Asking for a very hungry friend.",
+  "bn": "আর কেউ কি নতুন কিছু হাজির হয়েছে কি না সেই আশায় পাঁচবার ফ্রিজ খোলেন? আমার এক খুব ক্ষুধার্ত বন্ধুর হয়ে জিজ্ঞেস করছি।"
+ },
+ {
+  "id": "social-3",
+  "en": "We did it! 300 volunteers, 4 hours, and one beach that's finally free of plastic. Thank you to everyone who came out in the rain.",
+  "bn": "আমরা পেরেছি! ৩০০ স্বেচ্ছাসেবক, ৪ ঘণ্টা, আর একটি সৈকত যা অবশেষে প্লাস্টিকমুক্ত। বৃষ্টির মধ্যেও যাঁরা এসেছিলেন, তাঁদের সবাইকে ধন্যবাদ।"
+ },
+ {
+  "id": "social-4",
+  "en": "Unpopular opinion: the best part of a trip is the train ride there. Window seat, good playlist, zero responsibilities.",
+  "bn": "অনেকেই হয়তো একমত হবেন না: ভ্রমণের সবচেয়ে ভালো অংশ হলো ট্রেনে করে যাওয়াটা। জানালার পাশের সিট, ভালো একটা প্লেলিস্ট, আর কোনো দায়িত্ব নেই।"
+ },
+ {
+  "id": "social-5",
+  "en": "Giveaway time! Comment with your favourite houseplant before Sunday at 8 p.m., and we'll pick two winners at random.",
+  "bn": "উপহার জেতার সুযোগ! রবিবার রাত ৮টার আগে কমেন্টে আপনার প্রিয় ঘরোয়া গাছের নাম লিখুন, আমরা লটারির মাধ্যমে দুজন বিজয়ী বেছে নেব।"
+ },
+ {
+  "id": "social-6",
+  "en": "Ran my first 10K today and came in almost last. I have never been prouder of a terrible finishing time.",
+  "bn": "আজ জীবনের প্রথম ১০ কিলোমিটার দৌড় দিলাম এবং প্রায় সবার শেষে পৌঁছালাম। এত বাজে ফিনিশিং টাইম নিয়ে আমি আগে কখনো এত গর্বিত হইনি।"
+ },
+ {
+  "id": "blog-1",
+  "en": "Most people don't fail at saving money because they lack discipline. They fail because their plan leaves no room for a broken washing machine or a friend's birthday.",
+  "bn": "বেশিরভাগ মানুষ শৃঙ্খলার অভাবে টাকা জমাতে ব্যর্থ হন, এমন নয়। তাঁরা ব্যর্থ হন কারণ তাঁদের পরিকল্পনায় নষ্ট হয়ে যাওয়া ওয়াশিং মেশিন বা বন্ধুর জন্মদিনের জন্য কোনো জায়গা থাকে না।"
+ },
+ {
+  "id": "blog-2",
+  "en": "A small garden can be surprisingly productive. With just four square metres and six hours of sunlight a day, you can grow enough salad for two people all summer.",
+  "bn": "ছোট একটি বাগানও আশ্চর্য রকম ফলন দিতে পারে। মাত্র চার বর্গমিটার জায়গা আর দিনে ছয় ঘণ্টা রোদ পেলেই আপনি পুরো গ্রীষ্মে দুজনের জন্য যথেষ্ট সালাদের শাকসবজি ফলাতে পারবেন।"
+ },
+ {
+  "id": "blog-3",
+  "en": "When I first started working from home, I thought the hardest part would be staying focused. It turned out to be knowing when to stop.",
+  "bn": "যখন প্রথম বাসা থেকে কাজ শুরু করি, ভেবেছিলাম মনোযোগ ধরে রাখাটাই হবে সবচেয়ে কঠিন। পরে দেখা গেল, কঠিন হলো কখন থামতে হবে তা বোঝা।"
+ },
+ {
+  "id": "blog-4",
+  "en": "Good coffee starts long before the water boils. The age of the beans, the size of the grind and even the shape of the cup all influence what you taste.",
+  "bn": "ভালো কফির শুরু হয় পানি ফোটার অনেক আগেই। বিন কতটা পুরোনো, কতটা মিহি করে গুঁড়ো করা, এমনকি কাপের আকৃতিও আপনার পাওয়া স্বাদের ওপর প্রভাব ফেলে।"
+ },
+ {
+  "id": "blog-5",
+  "en": "Cities were once designed around the distance a person could comfortably walk. As cars became common, that scale stretched, and many neighbourhoods lost the corner shops that held them together.",
+  "bn": "একসময় শহরের নকশা করা হতো একজন মানুষ স্বচ্ছন্দে কতটা হাঁটতে পারে, সেই দূরত্ব মাথায় রেখে। গাড়ি সহজলভ্য হওয়ার সঙ্গে সঙ্গে সেই পরিসর বড় হতে থাকে, আর অনেক পাড়া হারিয়ে ফেলে মোড়ের সেই দোকানগুলো, যেগুলো পাড়াকে এক সুতোয় বেঁধে রাখত।"
+ },
+ {
+  "id": "blog-6",
+  "en": "If you only change one habit this year, make it your bedtime. Going to sleep at the same hour every night can do more for your mood than any expensive gadget.",
+  "bn": "এ বছর যদি কেবল একটি অভ্যাস বদলান, তবে ঘুমাতে যাওয়ার সময়টি বদলান। প্রতি রাতে একই সময়ে ঘুমাতে গেলে আপনার মন-মেজাজের যে উপকার হবে, তা কোনো দামি গ্যাজেটের চেয়েও বেশি হতে পারে।"
+ },
+ {
+  "id": "ui-1",
+  "en": "Your session has expired. Please sign in again to continue.",
+  "bn": "আপনার সেশনের মেয়াদ শেষ হয়ে গেছে। চালিয়ে যেতে আবার সাইন ইন করুন।"
+ },
+ {
+  "id": "ui-2",
+  "en": "Delete 3 selected files? This action can't be undone.",
+  "bn": "নির্বাচিত ৩টি ফাইল মুছবেন? এই কাজটি আর ফেরানো যাবে না।"
+ },
+ {
+  "id": "ui-3",
+  "en": "Password must be at least 12 characters long and include one number and one symbol.",
+  "bn": "পাসওয়ার্ড কমপক্ষে ১২ অক্ষরের হতে হবে এবং এতে একটি সংখ্যা ও একটি চিহ্ন থাকতে হবে।"
+ },
+ {
+  "id": "ui-4",
+  "en": "Save and continue",
+  "bn": "সেভ করে এগিয়ে যান"
+ },
+ {
+  "id": "ui-5",
+  "en": "You're offline. Changes will sync automatically when your connection is restored.",
+  "bn": "আপনি অফলাইনে আছেন। সংযোগ ফিরে এলে পরিবর্তনগুলো স্বয়ংক্রিয়ভাবে সিঙ্ক হবে।"
+ },
+ {
+  "id": "ui-6",
+  "en": "Nothing here yet! Tap the plus button to create your first list.",
+  "bn": "এখানে এখনো কিছু নেই! আপনার প্রথম তালিকা তৈরি করতে প্লাস বোতামে ট্যাপ করুন।"
+ },
+ {
+  "id": "kb-1",
+  "en": "Log in to your hosting control panel and open the Domains section. Click Add Domain, enter the name without \"www\", and then press Confirm.",
+  "bn": "আপনার হোস্টিং কন্ট্রোল প্যানেলে লগ ইন করে Domains সেকশনটি খুলুন। Add Domain-এ ক্লিক করুন, \"www\" ছাড়া ডোমেইনের নামটি লিখুন, তারপর Confirm চাপুন।"
+ },
+ {
+  "id": "kb-2",
+  "en": "Before you update your site, create a full backup from the Backups page. If the site is larger than 2 GB, download the files and the database separately.",
+  "bn": "সাইট আপডেট করার আগে Backups পেজ থেকে একটি পূর্ণ ব্যাকআপ তৈরি করুন। সাইটের আকার ২ GB-র বেশি হলে ফাইল ও ডেটাবেস আলাদাভাবে ডাউনলোড করুন।"
+ },
+ {
+  "id": "kb-3",
+  "en": "To point your domain to our servers, replace the existing nameservers with the two listed in your welcome email. DNS changes can take up to 48 hours to spread worldwide.",
+  "bn": "আপনার ডোমেইনকে আমাদের সার্ভারের সঙ্গে যুক্ত করতে বর্তমান নেমসার্ভারগুলো বদলে আপনার স্বাগত ইমেইলে দেওয়া দুটি নেমসার্ভার বসান। DNS-এর পরিবর্তন সারা বিশ্বে ছড়াতে ৪৮ ঘণ্টা পর্যন্ত সময় লাগতে পারে।"
+ },
+ {
+  "id": "kb-4",
+  "en": "If you see a 500 error after editing the .htaccess file, rename the file to .htaccess_old and reload the page. If the site loads, the problem is in one of the rules you added.",
+  "bn": ".htaccess ফাইল সম্পাদনার পর যদি 500 এরর দেখতে পান, ফাইলটির নাম বদলে .htaccess_old করুন এবং পেজটি রিলোড করুন। সাইট লোড হলে বুঝবেন, আপনার যোগ করা কোনো একটি নিয়মে সমস্যা আছে।"
+ },
+ {
+  "id": "kb-5",
+  "en": "Open the SSL/TLS page, select your domain, and click Install Free Certificate. Once the status changes to Active, turn on Force HTTPS.",
+  "bn": "SSL/TLS পেজটি খুলুন, আপনার ডোমেইন নির্বাচন করুন এবং Install Free Certificate-এ ক্লিক করুন। স্ট্যাটাস Active হয়ে গেলে Force HTTPS চালু করুন।"
+ },
+ {
+  "id": "kb-6",
+  "en": "Connect with your FTP client using port 21, or port 22 if you prefer SFTP. Upload your website files to the public_html folder, not to the root directory.",
+  "bn": "আপনার FTP ক্লায়েন্ট দিয়ে পোর্ট 21 ব্যবহার করে সংযোগ করুন, অথবা SFTP পছন্দ করলে পোর্ট 22 ব্যবহার করুন। ওয়েবসাইটের ফাইলগুলো রুট ডিরেক্টরিতে নয়, public_html ফোল্ডারে আপলোড করুন।"
+ },
+ {
+  "id": "notice-1",
+  "en": "The lift in Block B will be out of service on Tuesday from 9 a.m. to 1 p.m. for routine maintenance. Please use the stairs or the lift in Block A.",
+  "bn": "নিয়মিত রক্ষণাবেক্ষণের জন্য মঙ্গলবার সকাল ৯টা থেকে দুপুর ১টা পর্যন্ত ব্লক বি-র লিফট বন্ধ থাকবে। অনুগ্রহ করে সিঁড়ি অথবা ব্লক এ-র লিফট ব্যবহার করুন।"
+ },
+ {
+  "id": "notice-2",
+  "en": "School will close at 12:30 p.m. on Friday because of the staff training day. Pupils who take the bus will be picked up at 12:45 p.m. from the main gate.",
+  "bn": "স্টাফ প্রশিক্ষণ দিবসের কারণে শুক্রবার দুপুর ১২:৩০-এ স্কুল ছুটি হবে। যেসব শিক্ষার্থী বাসে যাতায়াত করে, তাদের দুপুর ১২:৪৫-এ মূল ফটক থেকে তুলে নেওয়া হবে।"
+ },
+ {
+  "id": "notice-3",
+  "en": "Please do not leave bicycles in the stairwell. Any bicycle found there after 30 September will be removed and stored at the owner's expense.",
+  "bn": "অনুগ্রহ করে সিঁড়িঘরে সাইকেল রাখবেন না। ৩০ সেপ্টেম্বরের পর সেখানে কোনো সাইকেল পাওয়া গেলে তা সরিয়ে মালিকের খরচে সংরক্ষণ করা হবে।"
+ },
+ {
+  "id": "notice-4",
+  "en": "To whoever keeps taking lunches from the third-floor fridge: we have noticed, and we are hungry. Please label your own food and leave everyone else's alone.",
+  "bn": "তৃতীয় তলার ফ্রিজ থেকে যিনি নিয়মিত দুপুরের খাবার সরিয়ে নিচ্ছেন, তাঁকে বলছি: ব্যাপারটা আমাদের নজরে এসেছে, আর আমরা ক্ষুধার্ত। অনুগ্রহ করে নিজের খাবারে লেবেল লাগান এবং অন্যের খাবারে হাত দেবেন না।"
+ },
+ {
+  "id": "notice-5",
+  "en": "Water will be shut off on floors 5 to 8 this Wednesday between 10 a.m. and 2 p.m. We recommend filling a few containers in advance.",
+  "bn": "এই বুধবার সকাল ১০টা থেকে দুপুর ২টা পর্যন্ত ৫ম থেকে ৮ম তলায় পানি সরবরাহ বন্ধ থাকবে। আগে থেকেই কয়েকটি পাত্রে পানি ভরে রাখার পরামর্শ দিচ্ছি।"
+ },
+ {
+  "id": "notice-6",
+  "en": "Permission slips for the museum trip must be returned to the class teacher by 14 May. Students without a signed slip will not be able to take part.",
+  "bn": "জাদুঘর ভ্রমণের অনুমতিপত্র ১৪ মে-র মধ্যে শ্রেণিশিক্ষকের কাছে জমা দিতে হবে। স্বাক্ষরিত অনুমতিপত্র ছাড়া কোনো শিক্ষার্থী অংশ নিতে পারবে না।"
+ },
+ {
+  "id": "product-1",
+  "en": "Stay warm without the bulk. This lightweight merino jumper is soft enough to wear against bare skin and comes in seven muted colours.",
+  "bn": "ভারী পোশাকের ঝামেলা ছাড়াই উষ্ণ থাকুন। হালকা এই মেরিনো উলের সোয়েটারটি এতই নরম যে সরাসরি গায়ে পরা যায়। পাওয়া যাচ্ছে সাতটি হালকা-স্নিগ্ধ রঙে।"
+ },
+ {
+  "id": "product-2",
+  "en": "This 1.2-litre steel bottle keeps drinks cold for 24 hours and hot for 12. The leakproof lid opens with one hand, so you never have to stop walking.",
+  "bn": "১.২ লিটারের এই স্টিলের বোতল পানীয়কে ২৪ ঘণ্টা ঠান্ডা এবং ১২ ঘণ্টা গরম রাখে। লিকপ্রুফ ঢাকনাটি এক হাতেই খোলা যায়, তাই আপনাকে হাঁটা থামাতে হবে না।"
+ },
+ {
+  "id": "product-3",
+  "en": "Meet the desk lamp that knows when to calm down. Choose from five brightness levels, or let the built-in sensor adjust the light for you.",
+  "bn": "পরিচিত হোন এমন এক ডেস্ক ল্যাম্পের সঙ্গে, যে জানে কখন শান্ত হতে হয়। পাঁচটি উজ্জ্বলতার মাত্রা থেকে বেছে নিন, অথবা বিল্ট-ইন সেন্সরকেই আপনার জন্য আলো ঠিক করে নিতে দিন।"
+ },
+ {
+  "id": "product-4",
+  "en": "Handmade from solid oak, each chopping board has its own unique grain. Wash by hand and oil once a month to keep it looking its best.",
+  "bn": "নিরেট ওক কাঠ দিয়ে হাতে তৈরি প্রতিটি চপিং বোর্ডের রয়েছে নিজস্ব অনন্য আঁশের নকশা। সৌন্দর্য অটুট রাখতে হাতে ধুয়ে নিন এবং মাসে একবার তেল লাগান।"
+ },
+ {
+  "id": "product-5",
+  "en": "A roomy backpack with a padded sleeve for laptops up to 15 inches. Order two or more and get free delivery.",
+  "bn": "প্রশস্ত এই ব্যাকপ্যাকে ১৫ ইঞ্চি পর্যন্ত ল্যাপটপ রাখার জন্য রয়েছে প্যাডেড পকেট। দুটি বা তার বেশি অর্ডার করলে ডেলিভারি ফ্রি।"
+ },
+ {
+  "id": "product-6",
+  "en": "Turn bath time into an adventure with this set of eight floating animals. Made from natural rubber and suitable for children aged 12 months and over.",
+  "bn": "আটটি ভাসমান প্রাণীর এই সেট দিয়ে গোসলের সময়কে করে তুলুন এক রোমাঞ্চকর অভিযান। প্রাকৃতিক রাবারে তৈরি এবং ১২ মাস ও তার বেশি বয়সী শিশুদের উপযোগী।"
+ }
+]
