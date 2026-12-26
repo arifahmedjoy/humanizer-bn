@@ -1,8 +1,6 @@
 # humanizer-bn
 
-Makes Bangla (বাংলা) read like a person in Bangladesh wrote it, without changing what it says. It removes
-patterns left by AI writing and by translation from English. Legal documents are written in সাধু, and the
-reply says that a lawyer should check them.
+Makes Bangla (বাংলা) read like a person in Bangladesh wrote it, without changing what it says. It removes patterns left by AI writing and by translation from English. Legal documents are written in সাধু, and the reply says that a lawyer should check them.
 
 ## Install
 
@@ -26,14 +24,10 @@ Ask in Bangla or English:
 
 ## Limits
 
-Check meaning before you publish. One legal sentence sent on its own often stays চলিত, so say that it is from a
-legal document. Test results are in the
-[project README](https://github.com/arifahmedjoy/humanizer-bn#how-well-it-works).
+Check meaning before you publish. One legal sentence sent on its own often stays চলিত, so say that it is from a legal document. Test results are in the [project README](https://github.com/arifahmedjoy/humanizer-bn#how-well-it-works).
 
 ## Privacy and support
 
-The plugin is a set of written instructions. It collects and stores no data and contacts no server. Your text is
-handled by the AI tool you use, under that tool's privacy terms.
+The plugin is a set of written instructions. It collects and stores no data and contacts no server. Your text is handled by the AI tool you use, under that tool's privacy terms. See the [privacy policy](https://github.com/arifahmedjoy/humanizer-bn/blob/main/PRIVACY.md).
 
-For help or a bug, [open an issue](https://github.com/arifahmedjoy/humanizer-bn/issues). For a security problem,
-see the [security policy](https://github.com/arifahmedjoy/humanizer-bn/security/policy).
+For help or a bug, [open an issue](https://github.com/arifahmedjoy/humanizer-bn/issues). For a security problem, see the [security policy](https://github.com/arifahmedjoy/humanizer-bn/security/policy). 
