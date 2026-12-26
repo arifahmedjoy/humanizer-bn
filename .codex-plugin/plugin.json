@@ -28,6 +28,7 @@
       "Review this Bangla and show what sounds translated"
     ],
     "composerIcon": "./assets/icon.png",
-    "logo": "./assets/icon.png"
+    "logo": "./assets/icon.png",
+    "privacyPolicyURL": "https://github.com/arifahmedjoy/humanizer-bn/blob/main/PRIVACY.md"
   }
 }
