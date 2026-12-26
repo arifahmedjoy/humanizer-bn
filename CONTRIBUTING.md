@@ -3,6 +3,9 @@
 The most useful thing you can send is a line that sounds wrong to you as a Bangla reader. You do not
 need to write code. বাংলায় লিখলেও চলবে।
 
+After changing `SKILL.md`, run `python tools/build_directory.py`. It rebuilds `directory/`, the copy sent to
+the Claude plugin directory.
+
 ## Report a line
 
 Open an issue with the "Unnatural or wrong line" form. Give the text before, what the skill returned,
