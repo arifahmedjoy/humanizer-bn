@@ -79,6 +79,9 @@ items included. Buttons, emails, chat replies, FAQs and help pages that only tal
 - Add no clause. If a line is unclear, contradicts another or differs from the English, report it
   after the text; do not repair the rule yourself.
 
+Whenever you write or rewrite legal text, tell the user in your reply, outside the document itself, that a
+lawyer should check it before use.
+
 ## Modes
 
 - **Rewrite** (default): return the finished text.

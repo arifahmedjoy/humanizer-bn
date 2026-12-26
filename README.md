@@ -73,9 +73,48 @@ python skills/humanizer-bn/scripts/check_bn.py before.md after.md
 python skills/humanizer-bn/scripts/check_bn.py --legal terms.md
 ```
 
+## Examples
+
+Real outputs from the test runs (Claude Sonnet 5.6).
+
+**A support reply translated from English**
+
+> Before: যোগাযোগ করার জন্য ধন্যবাদ। আপনার পার্সেলটি ক্ষতিগ্রস্ত অবস্থায় পৌঁছেছে বলে আমরা দুঃখিত। ১৪ দিনের মধ্যে বাক্সটির একটি ছবি পাঠালে আমরা কোনো অতিরিক্ত খরচ ছাড়াই নতুন একটি পাঠিয়ে দেব।
+>
+> After: যোগাযোগ করার জন্য ধন্যবাদ। পার্সেলটা নষ্ট অবস্থায় আপনার হাতে পৌঁছেছে, এজন্য আমরা দুঃখিত। ১৪ দিনের মধ্যে বাক্সটার একটা ছবি পাঠালে আমরা নতুন আরেকটা পাঠিয়ে দেব, বাড়তি কোনো খরচ লাগবে না।
+
+**A password rule on a sign-up screen**
+
+> Before: পাসওয়ার্ড কমপক্ষে ১২ অক্ষরের হতে হবে এবং এতে একটি সংখ্যা ও একটি চিহ্ন থাকতে হবে।
+>
+> After: পাসওয়ার্ডে অন্তত ১২টা অক্ষর থাকতে হবে, সাথে একটা সংখ্যা আর একটা চিহ্ন।
+
+**A line from a tenancy agreement, moved to সাধু**
+
+> Before: ভাড়াটিয়া প্রতি মাসের ৫ তারিখের মধ্যে ভাড়া দেবেন, না দিলে ২% জরিমানা হবে।
+>
+> After: ভাড়াটিয়া প্রতি মাসের ৫ তারিখের মধ্যে ভাড়া পরিশোধ করিবেন, অন্যথায় ২% জরিমানা হইবে।
+
+## Troubleshooting
+
+- **The skill does not start.** Name it: "humanizer-bn দিয়ে এই লেখাটা ঠিক করো". After installing, open a new session.
+- **Legal text came back in চলিত.** Say that it is from a legal document, and what kind.
+- **It changed something it should not have.** Ask it to review instead of rewrite, or run `check_bn.py` on both
+  versions to see changed numbers and links.
+- **It sounds wrong.** [Open an issue](https://github.com/arifahmedjoy/humanizer-bn/issues) with the line.
+
+## Privacy and support
+
+The skill is a set of written instructions and one local script. It collects no data, stores nothing and contacts
+no server of ours. Your text is handled by the AI tool you use, under that tool's privacy terms.
+`check_bn.py` only reads the files you name. The scripts in `evals/` call Claude on your own account.
+
+For help or a bug, [open an issue](https://github.com/arifahmedjoy/humanizer-bn/issues). For a security problem,
+follow [SECURITY.md](SECURITY.md).
+
 ## How well it works
 
-Tested on version 1.3.0, on 27 December 2026. Each text was sent to a fresh session twice, once with the skill
+Tested on version 1.3.0 (1.3.1 only adds a lawyer-check notice to legal replies), on 27 December 2026. Each text was sent to a fresh session twice, once with the skill
 and once without, with the request "Humanize this Bangla text". A separate, stronger Claude model judged the
 pairs blind, then again with the order swapped. The texts were new: 48 translations from fresh English, 16
 Bangla messages that were already natural, and 6 legal lines. The rules were not tuned on them.

@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.1
+
+- Legal replies now say that a lawyer should check the text before use.
+- README: examples, troubleshooting, privacy and support.
+
 ## 1.3.0, first public release
 
 - Install manifests for Claude Code, Codex, Gemini CLI and Cursor, and an icon.
