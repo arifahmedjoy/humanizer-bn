@@ -1,0 +1,33 @@
+{
+  "name": "humanizer-bn",
+  "version": "1.3.0",
+  "description": "Make Bangla (বাংলাদেশি চলিত) read like a person wrote it, without changing the meaning. Legal documents in সাধু.",
+  "author": {
+    "name": "arifahmedjoy"
+  },
+  "license": "MIT",
+  "keywords": [
+    "bangla",
+    "bengali",
+    "humanizer",
+    "writing"
+  ],
+  "homepage": "https://github.com/arifahmedjoy/humanizer-bn",
+  "repository": "https://github.com/arifahmedjoy/humanizer-bn",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Bangla Humanizer",
+    "shortDescription": "Natural Bangla writing",
+    "longDescription": "Rewrites, reviews and writes Bangla for readers in Bangladesh so it reads like a person wrote it, without changing the meaning. Legal documents are written in সাধু.",
+    "developerName": "arifahmedjoy",
+    "category": "Productivity",
+    "capabilities": [],
+    "websiteURL": "https://github.com/arifahmedjoy/humanizer-bn",
+    "defaultPrompt": [
+      "এই লেখাটা স্বাভাবিক করো",
+      "Review this Bangla and show what sounds translated"
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
+}

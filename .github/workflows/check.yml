@@ -17,6 +17,6 @@ jobs:
       - run: python -m unittest discover -s tests -v
       - name: JSON files parse
         run: |
-          for f in .claude-plugin/*.json evals/*.json; do
+          for f in .claude-plugin/*.json .codex-plugin/*.json .cursor-plugin/*.json .agents/plugins/*.json gemini-extension.json evals/*.json; do
             python -c "import json,sys; json.load(open(sys.argv[1], encoding='utf-8'))" "$f"
           done

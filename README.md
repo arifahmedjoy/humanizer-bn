@@ -22,6 +22,24 @@ claude plugin marketplace add arifahmedjoy/humanizer-bn
 claude plugin install humanizer-bn@humanizer-bn
 ```
 
+**OpenAI Codex**
+
+```sh
+codex plugin marketplace add arifahmedjoy/humanizer-bn
+codex plugin add humanizer-bn@humanizer-bn
+```
+
+**Gemini CLI**
+
+```sh
+gemini extensions install https://github.com/arifahmedjoy/humanizer-bn
+```
+
+**Cursor**
+
+The repository has a Cursor plugin manifest, which we have not tested in Cursor yet. Until it is listed, copy
+the skill by hand as below.
+
 **Any agent that reads `SKILL.md` files**
 
 ```sh
