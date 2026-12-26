@@ -1,4 +1,4 @@
-"""Build directory/: the script-free plugin folder for the Claude plugin directory.
+"""Build claude-directory/: the script-free plugin folder for the Claude plugin directory.
 
 The directory refuses scripts from unverified publishers, so its copy of the skill
 checks by hand. Run after changing SKILL.md, the manifest, the icon or the licence.
@@ -8,7 +8,7 @@ import shutil
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "directory"
+OUT = ROOT / "claude-directory"
 BY_HAND = ("5. For long text, several pages or a file, compare numbers, dates and links with the original\n"
            "   one by one, and check that all pages use the same words and the same form of address. In a legal\n"
            "   document, look for চলিত forms left in সাধু text.\n")

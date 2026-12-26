@@ -3,8 +3,9 @@
 The most useful thing you can send is a line that sounds wrong to you as a Bangla reader. You do not
 need to write code. বাংলায় লিখলেও চলবে।
 
-After changing `SKILL.md`, run `python tools/build_directory.py`. It rebuilds `directory/`, the copy sent to
-the Claude plugin directory.
+After changing `SKILL.md`, run `python tools/build_claude_directory.py`. It rebuilds `claude-directory/`, the copy sent to
+the Claude plugin directory. Do the same after changing the manifest, icon or licence. The check on GitHub
+fails if you forget. `claude-directory/README.md` is written by hand.
 
 ## Report a line
 
