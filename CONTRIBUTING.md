@@ -7,6 +7,19 @@ After changing `SKILL.md`, run `python tools/build_claude_directory.py`. It rebu
 the Claude plugin directory. Do the same after changing the manifest, icon or licence. The check on GitHub
 fails if you forget. `claude-directory/README.md` is written by hand.
 
+## Where it is published
+
+| Channel | How an update reaches it |
+|---|---|
+| GitHub, `npx skills`, Codex and Claude Code installs from this repository | On push to `main` |
+| Claude plugin directory | Reads `claude-directory/`. New commits are scanned, then the maintainer publishes them |
+| Gemini CLI gallery | Picked up from the `gemini-cli-extension` topic and `gemini-extension.json` |
+| Cursor marketplace | Submitted, waiting for review |
+| OpenAI plugin directory | Not submitted: it was not accepting skill-only plugins on 27 December 2026. `tools/build_openai_zip.py` builds the upload |
+
+A release changes the version in every manifest and in `gemini-extension.json`, adds a CHANGELOG entry and
+rebuilds `claude-directory/`.
+
 ## Report a line
 
 Open an issue with the "Unnatural or wrong line" form. Give the text before, what the skill returned,

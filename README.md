@@ -10,12 +10,23 @@ A skill that makes Bangla read like a person in Bangladesh wrote it, without cha
 - Rewrites, reviews, writes or edits files in Bangladeshi চলিত.
 - Writes legal documents (terms, privacy, refund policy, agreements, notices) in সাধু.
 - Leaves good Bangla, casual chat, quotes, names, numbers and links alone.
-- Ships `check_bn.py`, which lists stiff wording, mixed address forms and digits, and reports numbers or
-  links that changed between two versions.
+- Includes `check_bn.py` in the GitHub installs. It lists stiff wording, mixed address forms and digits, and
+  reports numbers or links that changed between two versions.
 
 ## Install
 
-**Claude Code, as a plugin**
+**Claude, from the plugin directory**
+
+In Claude Code:
+
+```sh
+claude plugin install humanizer-bn@anthropic-plugin-directory
+```
+
+In the Claude apps and Cowork, search for `humanizer-bn` under Plugins. The directory version has no script, so
+the skill checks numbers and links by hand.
+
+**Claude Code, from GitHub (includes the script)**
 
 ```sh
 claude plugin marketplace add arifahmedjoy/humanizer-bn
@@ -29,7 +40,7 @@ codex plugin marketplace add arifahmedjoy/humanizer-bn
 codex plugin add humanizer-bn@humanizer-bn
 ```
 
-**Gemini CLI**
+**Gemini CLI** (also listed in the [extensions gallery](https://geminicli.com/extensions/))
 
 ```sh
 gemini extensions install https://github.com/arifahmedjoy/humanizer-bn
@@ -37,8 +48,8 @@ gemini extensions install https://github.com/arifahmedjoy/humanizer-bn
 
 **Cursor**
 
-The repository has a Cursor plugin manifest, which we have not tested in Cursor yet. Until it is listed, copy
-the skill by hand as below.
+The plugin is waiting for review in the Cursor marketplace and has not been tested in Cursor yet. Until it is
+listed, copy the skill by hand as below.
 
 **Any agent that reads `SKILL.md` files**
 
@@ -107,7 +118,8 @@ Real outputs from the test runs (Claude Sonnet 5.6).
 
 The skill is a set of written instructions and one local script. It collects no data, stores nothing and contacts
 no server of ours. Your text is handled by the AI tool you use, under that tool's privacy terms.
-`check_bn.py` only reads the files you name. The scripts in `evals/` call Claude on your own account.
+`check_bn.py` only reads the files you name. The scripts in `evals/` call Claude on your own account. Read the
+full [privacy policy](PRIVACY.md).
 
 For help or a bug, [open an issue](https://github.com/arifahmedjoy/humanizer-bn/issues). For a security problem,
 follow [SECURITY.md](SECURITY.md).
